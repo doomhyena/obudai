@@ -1,0 +1,346 @@
+{
+  "settings": {
+    "useAdvancedFormatting": false,
+    "countType": "word",
+    "countConfig": {
+      "customSuffix": "w",
+      "$sessionCountType": "word"
+    },
+    "countType2": "none",
+    "countConfig2": {
+      "$sessionCountType": "word"
+    },
+    "countType3": "none",
+    "countConfig3": {
+      "$sessionCountType": "word"
+    },
+    "pipeSeparator": "|",
+    "abbreviateDescriptions": false,
+    "alignment": "inline",
+    "showSameCountsOnFolders": true,
+    "folderCountType": "word",
+    "folderCountConfig": {
+      "customSuffix": "w",
+      "$sessionCountType": "word"
+    },
+    "folderCountType2": "none",
+    "folderCountConfig2": {
+      "$sessionCountType": "word"
+    },
+    "folderCountType3": "none",
+    "folderCountConfig3": {
+      "$sessionCountType": "word"
+    },
+    "folderPipeSeparator": "|",
+    "folderAbbreviateDescriptions": false,
+    "folderAlignment": "inline",
+    "showSameCountsOnRoot": true,
+    "rootCountType": "word",
+    "rootCountConfig": {
+      "customSuffix": "w",
+      "$sessionCountType": "word"
+    },
+    "rootCountType2": "none",
+    "rootCountConfig2": {
+      "$sessionCountType": "word"
+    },
+    "rootCountType3": "none",
+    "rootCountConfig3": {
+      "$sessionCountType": "word"
+    },
+    "rootPipeSeparator": "|",
+    "rootAbbreviateDescriptions": false,
+    "showAdvanced": false,
+    "wordsPerMinute": 265,
+    "charsPerMinute": 500,
+    "wordsPerPage": 300,
+    "charsPerPage": 1500,
+    "charsPerPageIncludesWhitespace": false,
+    "characterCountType": "AllCharacters",
+    "pageCountType": "ByWords",
+    "includeDirectories": "",
+    "excludeComments": false,
+    "excludeCodeBlocks": false,
+    "excludeNonVisibleLinkPortions": false,
+    "excludeFootnotes": false,
+    "momentDateFormat": "",
+    "debugMode": false
+  },
+  "cachedCounts": {
+    "Fizika/Elmélet/04.Dinamika és Megmaradási Törvények.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1548,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 5.16,
+      "characterCount": 14454,
+      "nonWhitespaceCharacterCount": 12136,
+      "readingTimeInMinutes": 5.841509433962264,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1790799627505,
+      "modifiedDate": 1790799659946,
+      "sizeInBytes": 15358,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 5.16,
+        "wordCount": 1548,
+        "characterCount": 14454,
+        "nonWhitespaceCharacterCount": 12136
+      }
+    },
+    "Fizika/Elmélet/03. Kinematika.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1237,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 4.123333333333333,
+      "characterCount": 11420,
+      "nonWhitespaceCharacterCount": 9860,
+      "readingTimeInMinutes": 4.667924528301887,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1790799508660,
+      "modifiedDate": 1790799535329,
+      "sizeInBytes": 12327,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 4.123333333333333,
+        "wordCount": 1237,
+        "characterCount": 11420,
+        "nonWhitespaceCharacterCount": 9860
+      }
+    },
+    "Fizika/Elmélet/01.A fizika alapfogalmai és informatikai kapcsolatai.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 4128,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 13.76,
+      "characterCount": 39099,
+      "nonWhitespaceCharacterCount": 33963,
+      "readingTimeInMinutes": 15.577358490566038,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1789028585267,
+      "modifiedDate": 1790799262887,
+      "sizeInBytes": 42208,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 13.76,
+        "wordCount": 4128,
+        "characterCount": 39099,
+        "nonWhitespaceCharacterCount": 33963
+      }
+    },
+    "Fizika/Elmélet/02.A matematikai fizika alapjai.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1843,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 6.1433333333333335,
+      "characterCount": 16724,
+      "nonWhitespaceCharacterCount": 14051,
+      "readingTimeInMinutes": 6.9547169811320755,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1790799340876,
+      "modifiedDate": 1790799407153,
+      "sizeInBytes": 17923,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 6.1433333333333335,
+        "wordCount": 1843,
+        "characterCount": 16724,
+        "nonWhitespaceCharacterCount": 14051
+      }
+    },
+    "Fizika/Gyakorlat/Rezések és hullámok.md": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1793700140393,
+      "modifiedDate": 1794750482133,
+      "sizeInBytes": 211279,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0
+      }
+    },
+    "Névtelen.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795519363807,
+      "modifiedDate": 1795519363807,
+      "sizeInBytes": 0,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0
+      }
+    },
+    "MAI/Gyakorlat/08.témakör.md": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1794838387719,
+      "modifiedDate": 1794849944397,
+      "sizeInBytes": 870711,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 11.393333333333333,
+        "wordCount": 3418,
+        "characterCount": 870707,
+        "nonWhitespaceCharacterCount": 863901
+      }
+    },
+    "MAI/Elmélet/11-het.md": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1794901551185,
+      "modifiedDate": 1795033239768,
+      "sizeInBytes": 1507903,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 19.626666666666665,
+        "wordCount": 5888,
+        "characterCount": 1507899,
+        "nonWhitespaceCharacterCount": 1496153
+      }
+    },
+    "PMP/3. Témakör - Tömbök és listák.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 450,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.5,
+      "characterCount": 4389,
+      "nonWhitespaceCharacterCount": 3536,
+      "readingTimeInMinutes": 1.6981132075471699,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1790798425582,
+      "modifiedDate": 1791855520940,
+      "sizeInBytes": 4702,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.5,
+        "wordCount": 450,
+        "characterCount": 4389,
+        "nonWhitespaceCharacterCount": 3536
+      }
+    },
+    "PMP/1. Témakör - Utasítások, változók, programvezérlés elágazással.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 437,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.4566666666666668,
+      "characterCount": 4368,
+      "nonWhitespaceCharacterCount": 3554,
+      "readingTimeInMinutes": 1.649056603773585,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1789036924179,
+      "modifiedDate": 1791855706740,
+      "sizeInBytes": 4705,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.4566666666666668,
+        "wordCount": 437,
+        "characterCount": 4368,
+        "nonWhitespaceCharacterCount": 3554
+      }
+    },
+    "PMP/2. Témakör - Ciklusok használata, véletlen számok, matematikai függvények.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 393,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.31,
+      "characterCount": 3910,
+      "nonWhitespaceCharacterCount": 3145,
+      "readingTimeInMinutes": 1.4830188679245282,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1789645124637,
+      "modifiedDate": 1790798564949,
+      "sizeInBytes": 4192,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.31,
+        "wordCount": 393,
+        "characterCount": 3910,
+        "nonWhitespaceCharacterCount": 3145
+      }
+    }
+  }
+}
