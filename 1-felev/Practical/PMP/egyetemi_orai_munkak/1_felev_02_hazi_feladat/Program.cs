@@ -6,6 +6,56 @@ namespace _1_felev_02_hazi_feladat
 {
     internal class Program
     {
+        static int SzamitSuly(string szo)
+        {
+            int osszeg = 0;
+            for (int i = 0; i < szo.Length; i++)
+            {
+                osszeg += szo[i] - 'a' + 1;
+            }
+            return osszeg;
+        }
+
+        static int SzoIndexe(List<string> lista, string ertek)
+        {
+            for (int i = 0; i < lista.Count; i++)
+            {
+                if (lista[i] == ertek)
+                    return i;
+            }
+            return -1;
+        }
+
+        static void CsokkCsorend(int[] tomb)
+        {
+            for (int i = 0; i < tomb.Length - 1; i++)
+            {
+                for (int j = 0; j < tomb.Length - 1 - i; j++)
+                {
+                    if (tomb[j] < tomb[j + 1])
+                    {
+                        int csere = tomb[j];
+                        tomb[j] = tomb[j + 1];
+                        tomb[j + 1] = csere;
+                    }
+                }
+            }
+        }
+        static void CsokkAbece(List<string> lista)
+        {
+            for (int i = 0; i < lista.Count - 1; i++)
+            {
+                for (int j = 0; j < lista.Count - 1 - i; j++)
+                {
+                    if (String.Compare(lista[j], lista[j + 1]) < 0)
+                    {
+                        string csere = lista[j];
+                        lista[j] = lista[j + 1];
+                        lista[j + 1] = csere;
+                    }
+                }
+            }
+        }
         static void Main(string[] args)
         {
             string[] bemeneti = File.ReadAllLines("input.txt");
@@ -102,57 +152,6 @@ namespace _1_felev_02_hazi_feladat
             File.WriteAllText("output.txt", kimenet);
 
             Console.ReadLine();
-        }
-
-        static int SzamitSuly(string szo)
-        {
-            int osszeg = 0;
-            for (int i = 0; i < szo.Length; i++)
-            {
-                osszeg += szo[i] - 'a' + 1;
-            }
-            return osszeg;
-        }
-
-        static int SzoIndexe(List<string> lista, string ertek)
-        {
-            for (int i = 0; i < lista.Count; i++)
-            {
-                if (lista[i] == ertek)
-                    return i;
-            }
-            return -1;
-        }
-
-        static void CsokkCsorend(int[] tomb)
-        {
-            for (int i = 0; i < tomb.Length - 1; i++)
-            {
-                for (int j = 0; j < tomb.Length - 1 - i; j++)
-                {
-                    if (tomb[j] < tomb[j + 1])
-                    {
-                        int csere = tomb[j];
-                        tomb[j] = tomb[j + 1];
-                        tomb[j + 1] = csere;
-                    }
-                }
-            }
-        }
-        static void CsokkAbece(List<string> lista)
-        {
-            for (int i = 0; i < lista.Count - 1; i++)
-            {
-                for (int j = 0; j < lista.Count - 1 - i; j++)
-                {
-                    if (String.Compare(lista[j], lista[j + 1]) < 0)
-                    {
-                        string csere = lista[j];
-                        lista[j] = lista[j + 1];
-                        lista[j + 1] = csere;
-                    }
-                }
-            }
         }
     }
 }

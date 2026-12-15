@@ -47,7 +47,7 @@ namespace _1_felev_08_het
 
         public bool IsIncluded(Player pl)
         {
-            int i = 1 - 1; // 0
+            int i = 1 - 1;
             int n = this.players.Length - 1;
 
             while ((i <= n) && !(this.players[i] == pl))
