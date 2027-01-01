@@ -895,7 +895,13 @@
     "mai": 883,
     "tanmod": 884,
     "ima": 885,
-    "pmp": 886
+    "pmp": 886,
+    "Fizika": 887,
+    "egyetem": 888,
+    "PMP": 889,
+    "IMA": 890,
+    "MAI": 891,
+    "TanMod": 892
   },
   "_version": 3
 }

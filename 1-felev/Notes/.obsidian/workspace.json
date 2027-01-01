@@ -11,17 +11,12 @@
             "id": "fb23a43dabff9d93",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "excalidraw",
               "state": {
-                "file": "00 - Kezdőlap.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "IMA/01 - Számrendszerek és számábrázolás.excalidraw.md"
               },
-              "icon": "lucide-file",
-              "title": "00 - Kezdőlap"
+              "icon": "excalidraw-icon",
+              "title": "01 - Számrendszerek és számábrázolás.excalidraw"
             }
           }
         ]
@@ -219,6 +214,8 @@
   },
   "active": "fb23a43dabff9d93",
   "lastOpenFiles": [
+    "IMA/00 - IMA áttekintés.md",
+    "00 - Kezdőlap.md",
     "Fizika/Jegyzetek/12 - Fénytan.md",
     "Fizika/Jegyzetek/11 - Elektromosságtan III.md",
     "Fizika/Jegyzetek/10 - Elektromosságtan II.md",
@@ -236,7 +233,6 @@
     "OLVASS_EL.md",
     "IMA/02 - Számelmélet.md",
     "IMA/01 - Számrendszerek és számábrázolás.md",
-    "IMA/00 - IMA áttekintés.md",
     "Excalidraw/MAI - Kapcsolati térkép.excalidraw.md",
     "Excalidraw/IMA - Kapcsolati térkép.excalidraw.md",
     "Excalidraw/Fizika - Kapcsolati térkép.excalidraw.md",
@@ -246,7 +242,6 @@
     "Fizika/Elmélet/10 - Elektromosságtan II.md",
     "Fizika/Elmélet/08 - Hőtan.md",
     "Fizika/Elmélet/07 - Statika.md",
-    "Fizika/Elmélet/06 - Energia.md",
     "Fizika/Önellenörző tesztek",
     "Matematikai alapismeretek/Gyakorlat",
     "Matematikai alapismeretek/Elmélet",
