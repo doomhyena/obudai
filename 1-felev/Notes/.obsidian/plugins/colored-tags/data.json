@@ -889,7 +889,13 @@
     "elektrosztatika": 877,
     "magnesseg": 878,
     "indukcio": 879,
-    "optika": 880
+    "optika": 880,
+    "oe": 881,
+    "2026-27-1": 882,
+    "mai": 883,
+    "tanmod": 884,
+    "ima": 885,
+    "pmp": 886
   },
   "_version": 3
 }
