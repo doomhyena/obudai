@@ -1,22 +1,19 @@
-# OE · 2026/27 · 1. félév
+# OE · 2026/27/1 – Kezdőlap
 
-## Tantárgyak
+Ez az Obsidian-vault a Google Drive OE/2026_27_1 teljes mappafájának bejárása után készült. **184 forrásfájl, 85 mappa; 138 érdemi szöveg, 46 kihagyott.**
 
-- [[TanMod/00 - TanMod áttekintés|TanMod — tanulási útvonal]]
-- [[PMP/00 - PMP áttekintés|PMP — tanulási útvonal]]
-- [[MAI/00 - MAI áttekintés|MAI — tanulási útvonal]]
-- [[IMA/00 - IMA áttekintés|IMA — tanulási útvonal]]
-- [[Fizika/00 - Fizika áttekintés|Fizika — tanulási útvonal]]
+## Tárgyak
 
-## Vizuális térképek
+- [[TanMod/00 - TanMod áttekintés|TanMod áttekintés]] — 7 Markdown-jegyzet, 14/15 olvasható forrás
+- [[PMP/00 - PMP áttekintés|PMP áttekintés]] — 15 Markdown-jegyzet, 35/44 olvasható forrás
+- [[MAI/00 - MAI áttekintés|MAI áttekintés]] — 11 Excalidraw-tábla, 34/34 olvasható forrás
+- [[IMA/00 - IMA áttekintés|IMA áttekintés]] — 16 Excalidraw-tábla, 33/69 olvasható forrás
+- [[Fizika/00 - Fizika áttekintés|Fizika áttekintés]] — 20 Excalidraw-tábla, 22/22 olvasható forrás
 
-- [[Excalidraw/MAI - Kapcsolati térkép.excalidraw.md|MAI — Excalidraw]]
-- [[Excalidraw/IMA - Kapcsolati térkép.excalidraw.md|IMA — Excalidraw]]
-- [[Excalidraw/Fizika - Kapcsolati térkép.excalidraw.md|Fizika — Excalidraw]]
+## Tanulás
 
-## Hogy működnek a kapcsolatok?
+- [[00 - Tárgyközi kapcsolatok]]
+- [[00 - Feldolgozási napló]]
+- [[OLVASS EL - megnyitás]]
 
-Minden témajegyzet tartalmaz előzményt, folytatást, és ahol értelmes, tantárgyak közötti hivatkozást. Az Obsidian Graph view ezeket automatikusan megjeleníti.
-
-> [!warning] Fontos
-> Ez a csomag egy **ténylegesen navigálható váz és első ellenőrzött jegyzetrészlet**, nem a Drive-on lévő minden PDF és videó teljes tartalmi átirata. A többi lapot ezért egyértelműen `temakor-index` állapottal jelöltem.
+A tudásanyag tematikus összefoglaló, képletekkel és példákkal; az eredeti dokumentumok linkjei megmaradnak.
