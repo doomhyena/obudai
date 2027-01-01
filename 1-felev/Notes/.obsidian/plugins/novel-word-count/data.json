@@ -67,6 +67,31 @@
     "debugMode": false
   },
   "cachedCounts": {
+    "Névtelen.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795519363807,
+      "modifiedDate": 1795519363807,
+      "sizeInBytes": 0,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0
+      }
+    },
     "PMP/3. Témakör - Tömbök és listák.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -90,31 +115,6 @@
         "wordCount": 450,
         "characterCount": 4389,
         "nonWhitespaceCharacterCount": 3536
-      }
-    },
-    "PMP/1. Témakör - Utasítások, változók, programvezérlés elágazással.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 437,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.4566666666666668,
-      "characterCount": 4368,
-      "nonWhitespaceCharacterCount": 3554,
-      "readingTimeInMinutes": 1.649056603773585,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1789036924179,
-      "modifiedDate": 1791855706740,
-      "sizeInBytes": 4705,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 1.4566666666666668,
-        "wordCount": 437,
-        "characterCount": 4368,
-        "nonWhitespaceCharacterCount": 3554
       }
     },
     "PMP/2. Témakör - Ciklusok használata, véletlen számok, matematikai függvények.md": {
@@ -142,6 +142,31 @@
         "nonWhitespaceCharacterCount": 3145
       }
     },
+    "PMP/1. Témakör - Utasítások, változók, programvezérlés elágazással.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 437,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.4566666666666668,
+      "characterCount": 4368,
+      "nonWhitespaceCharacterCount": 3554,
+      "readingTimeInMinutes": 1.649056603773585,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1789036924179,
+      "modifiedDate": 1791855706740,
+      "sizeInBytes": 4705,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.4566666666666668,
+        "wordCount": 437,
+        "characterCount": 4368,
+        "nonWhitespaceCharacterCount": 3554
+      }
+    },
     "MAI/Gyakorlat/08.témakör.md": {
       "isCountable": false,
       "targetNodeType": "file",
@@ -159,31 +184,6 @@
       "createdDate": 1794838387719,
       "modifiedDate": 1794849944397,
       "sizeInBytes": 870711,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0
-      }
-    },
-    "MAI/Elmélet/Drawing 2026-11-30 16.09.13.excalidraw.md": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796051353889,
-      "modifiedDate": 1796056180126,
-      "sizeInBytes": 1014469,
       "sessionStart": {
         "noteCount": 0,
         "pageCount": 0,
@@ -217,32 +217,7 @@
         "nonWhitespaceCharacterCount": 0
       }
     },
-    "Névtelen.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795519363807,
-      "modifiedDate": 1795519363807,
-      "sizeInBytes": 0,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0
-      }
-    },
-    "IMA/2-zh-felkészítő.md": {
+    "MAI/Elmélet/Drawing 2026-11-30 16.09.13.excalidraw.md": {
       "isCountable": false,
       "targetNodeType": "file",
       "noteCount": 0,
@@ -256,9 +231,9 @@
       "linkCount": 0,
       "embedCount": 0,
       "aliases": [],
-      "createdDate": 1796032488682,
-      "modifiedDate": 1796032976451,
-      "sizeInBytes": 153471,
+      "createdDate": 1796051353889,
+      "modifiedDate": 1796056180126,
+      "sizeInBytes": 1014469,
       "sessionStart": {
         "noteCount": 0,
         "pageCount": 0,
@@ -292,254 +267,351 @@
         "nonWhitespaceCharacterCount": 0
       }
     },
-    "Fizika/Önellenörző tesztek/10. Önellenőrző Teszt.md": {
-      "isCountable": true,
+    "IMA/2-zh-felkészítő.md": {
+      "isCountable": false,
       "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 390,
+      "noteCount": 0,
+      "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.3,
-      "characterCount": 3796,
-      "nonWhitespaceCharacterCount": 3215,
-      "readingTimeInMinutes": 1.471698113207547,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796683722409,
-      "modifiedDate": 1796684304431,
-      "sizeInBytes": 4088,
+      "aliases": [],
+      "createdDate": 1796032488682,
+      "modifiedDate": 1796032976451,
+      "sizeInBytes": 153471,
       "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 1.3,
-        "wordCount": 390,
-        "characterCount": 3796,
-        "nonWhitespaceCharacterCount": 3215
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0
       }
     },
-    "Fizika/Önellenörző tesztek/06. Önellenőrző Teszt.md": {
+    "Fizika/Önellenörző tesztek/12. Önellenőrző Teszt.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 121,
+      "wordCount": 538,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.4033333333333333,
-      "characterCount": 845,
-      "nonWhitespaceCharacterCount": 711,
-      "readingTimeInMinutes": 0.45660377358490567,
-      "linkCount": 0,
+      "pageCount": 1.7933333333333332,
+      "characterCount": 4164,
+      "nonWhitespaceCharacterCount": 3468,
+      "readingTimeInMinutes": 2.030188679245283,
+      "linkCount": 11,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796589525822,
-      "modifiedDate": 1796596674132,
-      "sizeInBytes": 896,
+      "aliases": [
+        "12. önellenőrző teszt",
+        "Optika"
+      ],
+      "createdDate": 1797266693249,
+      "modifiedDate": 1797456289389,
+      "sizeInBytes": 4821,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.4033333333333333,
-        "wordCount": 121,
-        "characterCount": 845,
-        "nonWhitespaceCharacterCount": 711
+        "pageCount": 1.8766666666666667,
+        "wordCount": 563,
+        "characterCount": 4419,
+        "nonWhitespaceCharacterCount": 3680
+      },
+      "frontmatter": {
+        "title": "12. Önellenőrző Teszt – Optika",
+        "aliases": [
+          "12. önellenőrző teszt",
+          "Optika"
+        ],
+        "tags": [
+          "fizika",
+          "onellenorzo-teszt",
+          "optika"
+        ],
+        "type": "önellenőrző-teszt",
+        "topic": "Fényvisszaverődés, lencsék, tükrök, törésmutató, száloptika"
       }
     },
-    "Fizika/Önellenörző tesztek/05. Önellenőrző Teszt.md": {
+    "Fizika/Önellenörző tesztek/11. Önellenőrző Teszt.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 126,
+      "wordCount": 643,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.42,
-      "characterCount": 745,
-      "nonWhitespaceCharacterCount": 608,
-      "readingTimeInMinutes": 0.47547169811320755,
+      "pageCount": 2.1433333333333335,
+      "characterCount": 5075,
+      "nonWhitespaceCharacterCount": 4238,
+      "readingTimeInMinutes": 2.4264150943396228,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
-      "createdDate": 1796589123177,
-      "modifiedDate": 1796589478659,
-      "sizeInBytes": 796,
+      "createdDate": 1797266498615,
+      "modifiedDate": 1797372860000,
+      "sizeInBytes": 5576,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.42,
-        "wordCount": 126,
-        "characterCount": 745,
-        "nonWhitespaceCharacterCount": 608
+        "pageCount": 2.1433333333333335,
+        "wordCount": 643,
+        "characterCount": 5075,
+        "nonWhitespaceCharacterCount": 4238
       }
     },
     "Fizika/Önellenörző tesztek/08. Önellenőrző Teszt.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 128,
+      "wordCount": 679,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.4266666666666667,
-      "characterCount": 786,
-      "nonWhitespaceCharacterCount": 648,
-      "readingTimeInMinutes": 0.4830188679245283,
+      "pageCount": 2.263333333333333,
+      "characterCount": 5109,
+      "nonWhitespaceCharacterCount": 4206,
+      "readingTimeInMinutes": 2.5622641509433963,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1796597284778,
-      "modifiedDate": 1796683718359,
-      "sizeInBytes": 872,
+      "modifiedDate": 1797372824000,
+      "sizeInBytes": 5641,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.4266666666666667,
-        "wordCount": 128,
-        "characterCount": 786,
-        "nonWhitespaceCharacterCount": 648
+        "pageCount": 2.263333333333333,
+        "wordCount": 679,
+        "characterCount": 5109,
+        "nonWhitespaceCharacterCount": 4206
       }
     },
     "Fizika/Önellenörző tesztek/07. Önellenőrző Teszt.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 140,
+      "wordCount": 687,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.4666666666666667,
-      "characterCount": 1040,
-      "nonWhitespaceCharacterCount": 891,
-      "readingTimeInMinutes": 0.5283018867924528,
+      "pageCount": 2.29,
+      "characterCount": 5420,
+      "nonWhitespaceCharacterCount": 4530,
+      "readingTimeInMinutes": 2.5924528301886793,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1796596698411,
-      "modifiedDate": 1796597283951,
-      "sizeInBytes": 1125,
+      "modifiedDate": 1797372808000,
+      "sizeInBytes": 5936,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.4666666666666667,
-        "wordCount": 140,
-        "characterCount": 1040,
-        "nonWhitespaceCharacterCount": 891
+        "pageCount": 2.29,
+        "wordCount": 687,
+        "characterCount": 5420,
+        "nonWhitespaceCharacterCount": 4530
       }
     },
-    "Fizika/Önellenörző tesztek/01. Önellenőrző Teszt.md": {
+    "Fizika/Önellenörző tesztek/06. Önellenőrző Teszt.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 129,
+      "wordCount": 656,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.43,
-      "characterCount": 1001,
-      "nonWhitespaceCharacterCount": 849,
-      "readingTimeInMinutes": 0.4867924528301887,
+      "pageCount": 2.1866666666666665,
+      "characterCount": 5338,
+      "nonWhitespaceCharacterCount": 4467,
+      "readingTimeInMinutes": 2.4754716981132074,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
-      "createdDate": 1796584638124,
-      "modifiedDate": 1796683439199,
-      "sizeInBytes": 1095,
+      "createdDate": 1796589525822,
+      "modifiedDate": 1797372792000,
+      "sizeInBytes": 5831,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.43,
-        "wordCount": 129,
-        "characterCount": 1001,
-        "nonWhitespaceCharacterCount": 849
+        "pageCount": 2.1866666666666665,
+        "wordCount": 656,
+        "characterCount": 5338,
+        "nonWhitespaceCharacterCount": 4467
       }
     },
-    "Fizika/Önellenörző tesztek/03. Önellenőrző Teszt.md": {
+    "Fizika/Önellenörző tesztek/05. Önellenőrző Teszt.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 172,
+      "wordCount": 628,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.5733333333333334,
-      "characterCount": 1198,
-      "nonWhitespaceCharacterCount": 1014,
-      "readingTimeInMinutes": 0.6490566037735849,
-      "linkCount": 0,
+      "pageCount": 2.0933333333333333,
+      "characterCount": 4625,
+      "nonWhitespaceCharacterCount": 3806,
+      "readingTimeInMinutes": 2.369811320754717,
+      "linkCount": 15,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796585765346,
-      "modifiedDate": 1796587116642,
-      "sizeInBytes": 1285,
+      "aliases": [
+        "5. önellenőrző teszt",
+        "Energia"
+      ],
+      "createdDate": 1796589123177,
+      "modifiedDate": 1797372772000,
+      "sizeInBytes": 5366,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.5733333333333334,
-        "wordCount": 172,
-        "characterCount": 1198,
-        "nonWhitespaceCharacterCount": 1014
-      }
-    },
-    "Fizika/Önellenörző tesztek/02. Önellenőrző Teszt.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 86,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.2866666666666667,
-      "characterCount": 629,
-      "nonWhitespaceCharacterCount": 521,
-      "readingTimeInMinutes": 0.32452830188679244,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796585086784,
-      "modifiedDate": 1796683474585,
-      "sizeInBytes": 679,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.2866666666666667,
-        "wordCount": 86,
-        "characterCount": 629,
-        "nonWhitespaceCharacterCount": 521
+        "pageCount": 2.183333333333333,
+        "wordCount": 655,
+        "characterCount": 4900,
+        "nonWhitespaceCharacterCount": 4034
+      },
+      "frontmatter": {
+        "title": "05. Önellenőrző Teszt – Munka, energia, teljesítmény",
+        "aliases": [
+          "5. önellenőrző teszt",
+          "Energia"
+        ],
+        "tags": [
+          "fizika",
+          "onellenorzo-teszt",
+          "energia",
+          "munka"
+        ],
+        "type": "önellenőrző-teszt",
+        "topic": "Munka, mozgási és helyzeti energia, energiamegmaradás, teljesítmény"
       }
     },
     "Fizika/Önellenörző tesztek/04. Önellenőrző Teszt.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 140,
+      "wordCount": 919,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.4666666666666667,
-      "characterCount": 878,
-      "nonWhitespaceCharacterCount": 727,
-      "readingTimeInMinutes": 0.5283018867924528,
+      "pageCount": 3.0633333333333335,
+      "characterCount": 6742,
+      "nonWhitespaceCharacterCount": 5590,
+      "readingTimeInMinutes": 3.4679245283018867,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1796585765346,
-      "modifiedDate": 1796589120999,
-      "sizeInBytes": 963,
+      "modifiedDate": 1797372758000,
+      "sizeInBytes": 7408,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.4666666666666667,
-        "wordCount": 140,
-        "characterCount": 878,
-        "nonWhitespaceCharacterCount": 727
+        "pageCount": 3.0633333333333335,
+        "wordCount": 919,
+        "characterCount": 6742,
+        "nonWhitespaceCharacterCount": 5590
       }
     },
-    "Fizika/Elmélet/04.Dinamika és Megmaradási Törvények.md": {
+    "Fizika/Önellenörző tesztek/03. Önellenőrző Teszt.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 1548,
+      "wordCount": 817,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 5.16,
-      "characterCount": 14454,
-      "nonWhitespaceCharacterCount": 12136,
-      "readingTimeInMinutes": 5.841509433962264,
+      "pageCount": 2.723333333333333,
+      "characterCount": 6137,
+      "nonWhitespaceCharacterCount": 5078,
+      "readingTimeInMinutes": 3.0830188679245283,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
-      "createdDate": 1790799627505,
-      "modifiedDate": 1790799659946,
-      "sizeInBytes": 15358,
+      "createdDate": 1796585765346,
+      "modifiedDate": 1797354134000,
+      "sizeInBytes": 6687,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 5.16,
-        "wordCount": 1548,
-        "characterCount": 14454,
-        "nonWhitespaceCharacterCount": 12136
+        "pageCount": 2.723333333333333,
+        "wordCount": 817,
+        "characterCount": 6137,
+        "nonWhitespaceCharacterCount": 5078
+      }
+    },
+    "Fizika/Önellenörző tesztek/02. Önellenőrző Teszt.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 820,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 2.7333333333333334,
+      "characterCount": 6499,
+      "nonWhitespaceCharacterCount": 5445,
+      "readingTimeInMinutes": 3.0943396226415096,
+      "linkCount": 14,
+      "embedCount": 0,
+      "aliases": [
+        "2. önellenőrző teszt",
+        "Matematikai eszköztár"
+      ],
+      "createdDate": 1796585086784,
+      "modifiedDate": 1797354114000,
+      "sizeInBytes": 7389,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 2.7333333333333334,
+        "wordCount": 820,
+        "characterCount": 6499,
+        "nonWhitespaceCharacterCount": 5445
+      },
+      "frontmatter": {
+        "title": "02. Önellenőrző Teszt – Matematikai eszköztár",
+        "aliases": [
+          "2. önellenőrző teszt",
+          "Matematikai eszköztár"
+        ],
+        "tags": [
+          "fizika",
+          "onellenorzo-teszt",
+          "matematika",
+          "vektorok",
+          "analizis"
+        ],
+        "type": "önellenőrző-teszt",
+        "topic": "Koordinátarendszerek, vektorok, derivált, integrál"
+      }
+    },
+    "Fizika/Önellenörző tesztek/01. Önellenőrző Teszt.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1440,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 4.8,
+      "characterCount": 11306,
+      "nonWhitespaceCharacterCount": 9555,
+      "readingTimeInMinutes": 5.433962264150943,
+      "linkCount": 19,
+      "embedCount": 0,
+      "aliases": [
+        "1. önellenőrző teszt",
+        "Fizikai alapok"
+      ],
+      "createdDate": 1796584638124,
+      "modifiedDate": 1797354084000,
+      "sizeInBytes": 12647,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 4.8,
+        "wordCount": 1440,
+        "characterCount": 11306,
+        "nonWhitespaceCharacterCount": 9555
+      },
+      "frontmatter": {
+        "title": "01. Önellenőrző Teszt – Fizikai alapok, mérés, modellezés",
+        "aliases": [
+          "1. önellenőrző teszt",
+          "Fizikai alapok"
+        ],
+        "tags": [
+          "fizika",
+          "onellenorzo-teszt",
+          "alapok",
+          "modellezes"
+        ],
+        "type": "önellenőrző-teszt",
+        "topic": "Fizikai alapok, mérés, modellezés"
       }
     },
     "Fizika/Elmélet/01.A fizika alapfogalmai és informatikai kapcsolatai.md": {
@@ -565,6 +637,31 @@
         "wordCount": 4128,
         "characterCount": 39099,
         "nonWhitespaceCharacterCount": 33963
+      }
+    },
+    "Fizika/Elmélet/04.Dinamika és Megmaradási Törvények.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1548,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 5.16,
+      "characterCount": 14454,
+      "nonWhitespaceCharacterCount": 12136,
+      "readingTimeInMinutes": 5.841509433962264,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1790799627505,
+      "modifiedDate": 1790799659946,
+      "sizeInBytes": 15358,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 5.16,
+        "wordCount": 1548,
+        "characterCount": 14454,
+        "nonWhitespaceCharacterCount": 12136
       }
     },
     "Fizika/Elmélet/03. Kinematika.md": {
@@ -617,48 +714,23 @@
         "nonWhitespaceCharacterCount": 14051
       }
     },
-    "Fizika/Önellenörző tesztek/11. Önellenőrző Teszt.md": {
+    "Fizika/Önellenörző tesztek/09. Önellenőrző Teszt.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 410,
+      "wordCount": 604,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 1.3666666666666667,
-      "characterCount": 3802,
-      "nonWhitespaceCharacterCount": 3201,
-      "readingTimeInMinutes": 1.5471698113207548,
+      "pageCount": 2.013333333333333,
+      "characterCount": 4861,
+      "nonWhitespaceCharacterCount": 4057,
+      "readingTimeInMinutes": 2.279245283018868,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
-      "createdDate": 1797266498615,
-      "modifiedDate": 1797266688633,
-      "sizeInBytes": 4113,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0
-      }
-    },
-    "Fizika/Önellenörző tesztek/12. Önellenőrző Teszt.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 383,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.2766666666666666,
-      "characterCount": 3700,
-      "nonWhitespaceCharacterCount": 3126,
-      "readingTimeInMinutes": 1.4452830188679244,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1797266693249,
-      "modifiedDate": 1797267237966,
-      "sizeInBytes": 3960,
+      "createdDate": 1796683722409,
+      "modifiedDate": 1797372844000,
+      "sizeInBytes": 5344,
       "sessionStart": {
         "noteCount": 0,
         "pageCount": 0,
