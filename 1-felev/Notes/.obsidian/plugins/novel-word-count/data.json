@@ -71,14 +71,14 @@
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 92,
+      "wordCount": 77,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.30666666666666664,
-      "characterCount": 953,
-      "nonWhitespaceCharacterCount": 830,
-      "readingTimeInMinutes": 0.3471698113207547,
-      "linkCount": 0,
+      "pageCount": 0.25666666666666665,
+      "characterCount": 814,
+      "nonWhitespaceCharacterCount": 707,
+      "readingTimeInMinutes": 0.29056603773584905,
+      "linkCount": 3,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820173150,
@@ -86,24 +86,34 @@
       "sizeInBytes": 1025,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.30666666666666664,
-        "wordCount": 92,
-        "characterCount": 953,
-        "nonWhitespaceCharacterCount": 830
+        "pageCount": 0.25666666666666665,
+        "wordCount": 77,
+        "characterCount": 814,
+        "nonWhitespaceCharacterCount": 707
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "tanmod"
+        ],
+        "tantargy": "TanMod",
+        "tema": "AI beadandókban és etikus tanulási portfólióban",
+        "feldolgozas": "temakor-index"
       }
     },
     "TanMod/06 - AI mint tanulási asszisztens, gyakorlás és vizsgafelkészülés.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 95,
+      "wordCount": 79,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.31666666666666665,
-      "characterCount": 994,
-      "nonWhitespaceCharacterCount": 867,
-      "readingTimeInMinutes": 0.3584905660377358,
-      "linkCount": 0,
+      "pageCount": 0.2633333333333333,
+      "characterCount": 842,
+      "nonWhitespaceCharacterCount": 732,
+      "readingTimeInMinutes": 0.2981132075471698,
+      "linkCount": 4,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820173148,
@@ -111,24 +121,34 @@
       "sizeInBytes": 1068,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.31666666666666665,
-        "wordCount": 95,
-        "characterCount": 994,
-        "nonWhitespaceCharacterCount": 867
+        "pageCount": 0.2633333333333333,
+        "wordCount": 79,
+        "characterCount": 842,
+        "nonWhitespaceCharacterCount": 732
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "tanmod"
+        ],
+        "tantargy": "TanMod",
+        "tema": "AI mint tanulási asszisztens, gyakorlás és vizsgafelkészülés",
+        "feldolgozas": "temakor-index"
       }
     },
     "TanMod/05 - AI-műveltség és promptolás tanulási célokra.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 94,
+      "wordCount": 80,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.31333333333333335,
-      "characterCount": 981,
-      "nonWhitespaceCharacterCount": 855,
-      "readingTimeInMinutes": 0.35471698113207545,
-      "linkCount": 0,
+      "pageCount": 0.26666666666666666,
+      "characterCount": 846,
+      "nonWhitespaceCharacterCount": 735,
+      "readingTimeInMinutes": 0.3018867924528302,
+      "linkCount": 4,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820173150,
@@ -136,49 +156,34 @@
       "sizeInBytes": 1057,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.31333333333333335,
-        "wordCount": 94,
-        "characterCount": 981,
-        "nonWhitespaceCharacterCount": 855
-      }
-    },
-    "TanMod/04 - Vizsgára tanulás, aktív felidézés és tanulási audit.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 93,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.31,
-      "characterCount": 978,
-      "nonWhitespaceCharacterCount": 853,
-      "readingTimeInMinutes": 0.35094339622641507,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820173131,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 1054,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.31,
-        "wordCount": 93,
-        "characterCount": 978,
-        "nonWhitespaceCharacterCount": 853
+        "pageCount": 0.26666666666666666,
+        "wordCount": 80,
+        "characterCount": 846,
+        "nonWhitespaceCharacterCount": 735
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "tanmod"
+        ],
+        "tantargy": "TanMod",
+        "tema": "AI-műveltség és promptolás tanulási célokra",
+        "feldolgozas": "temakor-index"
       }
     },
     "TanMod/03 - Tananyagfeldolgozás, jegyzetelés és forráskezelés.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 89,
+      "wordCount": 76,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.2966666666666667,
-      "characterCount": 977,
-      "nonWhitespaceCharacterCount": 856,
-      "readingTimeInMinutes": 0.33584905660377357,
-      "linkCount": 0,
+      "pageCount": 0.25333333333333335,
+      "characterCount": 836,
+      "nonWhitespaceCharacterCount": 729,
+      "readingTimeInMinutes": 0.28679245283018867,
+      "linkCount": 4,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820173143,
@@ -186,24 +191,69 @@
       "sizeInBytes": 1052,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.2966666666666667,
-        "wordCount": 89,
-        "characterCount": 977,
-        "nonWhitespaceCharacterCount": 856
+        "pageCount": 0.25333333333333335,
+        "wordCount": 76,
+        "characterCount": 836,
+        "nonWhitespaceCharacterCount": 729
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "tanmod"
+        ],
+        "tantargy": "TanMod",
+        "tema": "Tananyagfeldolgozás, jegyzetelés és forráskezelés",
+        "feldolgozas": "temakor-index"
+      }
+    },
+    "TanMod/04 - Vizsgára tanulás, aktív felidézés és tanulási audit.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 77,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.25666666666666665,
+      "characterCount": 835,
+      "nonWhitespaceCharacterCount": 727,
+      "readingTimeInMinutes": 0.29056603773584905,
+      "linkCount": 4,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798820173131,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 1054,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.25666666666666665,
+        "wordCount": 77,
+        "characterCount": 835,
+        "nonWhitespaceCharacterCount": 727
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "tanmod"
+        ],
+        "tantargy": "TanMod",
+        "tema": "Vizsgára tanulás, aktív felidézés és tanulási audit",
+        "feldolgozas": "temakor-index"
       }
     },
     "TanMod/02 - Időgazdálkodás, tervezés és halogatáskezelés.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 88,
+      "wordCount": 75,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.29333333333333333,
-      "characterCount": 973,
-      "nonWhitespaceCharacterCount": 853,
-      "readingTimeInMinutes": 0.3320754716981132,
-      "linkCount": 0,
+      "pageCount": 0.25,
+      "characterCount": 837,
+      "nonWhitespaceCharacterCount": 731,
+      "readingTimeInMinutes": 0.2830188679245283,
+      "linkCount": 4,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820173155,
@@ -211,24 +261,34 @@
       "sizeInBytes": 1048,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.29333333333333333,
-        "wordCount": 88,
-        "characterCount": 973,
-        "nonWhitespaceCharacterCount": 853
+        "pageCount": 0.25,
+        "wordCount": 75,
+        "characterCount": 837,
+        "nonWhitespaceCharacterCount": 731
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "tanmod"
+        ],
+        "tantargy": "TanMod",
+        "tema": "Időgazdálkodás, tervezés és halogatáskezelés",
+        "feldolgozas": "temakor-index"
       }
     },
     "TanMod/01 - Egyetemi tanulási rendszer és önszabályozott tanulás.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 90,
+      "wordCount": 75,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.3,
-      "characterCount": 957,
-      "nonWhitespaceCharacterCount": 836,
-      "readingTimeInMinutes": 0.33962264150943394,
-      "linkCount": 0,
+      "pageCount": 0.25,
+      "characterCount": 813,
+      "nonWhitespaceCharacterCount": 708,
+      "readingTimeInMinutes": 0.2830188679245283,
+      "linkCount": 3,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820173153,
@@ -236,10 +296,20 @@
       "sizeInBytes": 1029,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.3,
-        "wordCount": 90,
-        "characterCount": 957,
-        "nonWhitespaceCharacterCount": 836
+        "pageCount": 0.25,
+        "wordCount": 75,
+        "characterCount": 813,
+        "nonWhitespaceCharacterCount": 708
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "tanmod"
+        ],
+        "tantargy": "TanMod",
+        "tema": "Egyetemi tanulási rendszer és önszabályozott tanulás",
+        "feldolgozas": "temakor-index"
       }
     },
     "TanMod/00 - TanMod áttekintés.md": {
@@ -253,7 +323,7 @@
       "characterCount": 751,
       "nonWhitespaceCharacterCount": 663,
       "readingTimeInMinutes": 0.2830188679245283,
-      "linkCount": 0,
+      "linkCount": 7,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820173153,
@@ -267,293 +337,18 @@
         "nonWhitespaceCharacterCount": 663
       }
     },
-    "MAI/10 - Elemi függvények.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 80,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.26666666666666666,
-      "characterCount": 844,
-      "nonWhitespaceCharacterCount": 733,
-      "readingTimeInMinutes": 0.3018867924528302,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820082279,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 908,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.26666666666666666,
-        "wordCount": 80,
-        "characterCount": 844,
-        "nonWhitespaceCharacterCount": 733
-      }
-    },
-    "MAI/09 - Függvények és tulajdonságaik.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 75,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.25,
-      "characterCount": 808,
-      "nonWhitespaceCharacterCount": 700,
-      "readingTimeInMinutes": 0.2830188679245283,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820082305,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 864,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.25,
-        "wordCount": 75,
-        "characterCount": 808,
-        "nonWhitespaceCharacterCount": 700
-      }
-    },
-    "MAI/08 - Halmazok.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 77,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.25666666666666665,
-      "characterCount": 824,
-      "nonWhitespaceCharacterCount": 715,
-      "readingTimeInMinutes": 0.29056603773584905,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820082305,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 880,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.25666666666666665,
-        "wordCount": 77,
-        "characterCount": 824,
-        "nonWhitespaceCharacterCount": 715
-      }
-    },
-    "MAI/07 - Komplex számok.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 78,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.26,
-      "characterCount": 816,
-      "nonWhitespaceCharacterCount": 706,
-      "readingTimeInMinutes": 0.2943396226415094,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820082311,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 871,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.26,
-        "wordCount": 78,
-        "characterCount": 816,
-        "nonWhitespaceCharacterCount": 706
-      }
-    },
-    "MAI/06 - Egyenes és sík.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 77,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.25666666666666665,
-      "characterCount": 803,
-      "nonWhitespaceCharacterCount": 693,
-      "readingTimeInMinutes": 0.29056603773584905,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820082313,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 855,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.25666666666666665,
-        "wordCount": 77,
-        "characterCount": 803,
-        "nonWhitespaceCharacterCount": 693
-      }
-    },
-    "MAI/05 - Vektoriális szorzat.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 74,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.24666666666666667,
-      "characterCount": 791,
-      "nonWhitespaceCharacterCount": 684,
-      "readingTimeInMinutes": 0.2792452830188679,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820082266,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 842,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.24666666666666667,
-        "wordCount": 74,
-        "characterCount": 791,
-        "nonWhitespaceCharacterCount": 684
-      }
-    },
-    "MAI/04 - Skaláris szorzat.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 72,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.24,
-      "characterCount": 787,
-      "nonWhitespaceCharacterCount": 682,
-      "readingTimeInMinutes": 0.27169811320754716,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820082310,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 836,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.24,
-        "wordCount": 72,
-        "characterCount": 787,
-        "nonWhitespaceCharacterCount": 682
-      }
-    },
-    "MAI/03 - Trigonometria.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 71,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.23666666666666666,
-      "characterCount": 785,
-      "nonWhitespaceCharacterCount": 681,
-      "readingTimeInMinutes": 0.2679245283018868,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820082313,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 833,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.23666666666666666,
-        "wordCount": 71,
-        "characterCount": 785,
-        "nonWhitespaceCharacterCount": 681
-      }
-    },
-    "MAI/02 - Vektorok.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 74,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.24666666666666667,
-      "characterCount": 795,
-      "nonWhitespaceCharacterCount": 688,
-      "readingTimeInMinutes": 0.2792452830188679,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820082300,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 848,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.24666666666666667,
-        "wordCount": 74,
-        "characterCount": 795,
-        "nonWhitespaceCharacterCount": 688
-      }
-    },
-    "MAI/01 - Valós számok, hatványozás és gyökvonás.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 166,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.5533333333333333,
-      "characterCount": 1462,
-      "nonWhitespaceCharacterCount": 1263,
-      "readingTimeInMinutes": 0.6264150943396226,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820082305,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 1571,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.5533333333333333,
-        "wordCount": 166,
-        "characterCount": 1462,
-        "nonWhitespaceCharacterCount": 1263
-      }
-    },
-    "MAI/00 - MAI áttekintés.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 69,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.23,
-      "characterCount": 683,
-      "nonWhitespaceCharacterCount": 595,
-      "readingTimeInMinutes": 0.26037735849056604,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820082305,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 722,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.23,
-        "wordCount": 69,
-        "characterCount": 683,
-        "nonWhitespaceCharacterCount": 595
-      }
-    },
     "PMP/13 - Rekurzív algoritmusok alkalmazásai.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 82,
+      "wordCount": 70,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.2733333333333333,
-      "characterCount": 881,
-      "nonWhitespaceCharacterCount": 768,
-      "readingTimeInMinutes": 0.30943396226415093,
-      "linkCount": 0,
+      "pageCount": 0.23333333333333334,
+      "characterCount": 761,
+      "nonWhitespaceCharacterCount": 661,
+      "readingTimeInMinutes": 0.2641509433962264,
+      "linkCount": 3,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820125713,
@@ -561,24 +356,34 @@
       "sizeInBytes": 942,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.2733333333333333,
-        "wordCount": 82,
-        "characterCount": 881,
-        "nonWhitespaceCharacterCount": 768
+        "pageCount": 0.23333333333333334,
+        "wordCount": 70,
+        "characterCount": 761,
+        "nonWhitespaceCharacterCount": 661
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "pmp"
+        ],
+        "tantargy": "PMP",
+        "tema": "Rekurzív algoritmusok alkalmazásai",
+        "feldolgozas": "temakor-index"
       }
     },
     "PMP/12 - Rekurzív algoritmusok alapjai.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 82,
+      "wordCount": 70,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.2733333333333333,
-      "characterCount": 881,
-      "nonWhitespaceCharacterCount": 767,
-      "readingTimeInMinutes": 0.30943396226415093,
-      "linkCount": 0,
+      "pageCount": 0.23333333333333334,
+      "characterCount": 766,
+      "nonWhitespaceCharacterCount": 665,
+      "readingTimeInMinutes": 0.2641509433962264,
+      "linkCount": 4,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820125703,
@@ -586,24 +391,34 @@
       "sizeInBytes": 937,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.2733333333333333,
-        "wordCount": 82,
-        "characterCount": 881,
-        "nonWhitespaceCharacterCount": 767
+        "pageCount": 0.23333333333333334,
+        "wordCount": 70,
+        "characterCount": 766,
+        "nonWhitespaceCharacterCount": 665
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "pmp"
+        ],
+        "tantargy": "PMP",
+        "tema": "Rekurzív algoritmusok alapjai",
+        "feldolgozas": "temakor-index"
       }
     },
     "PMP/11 - Rendező algoritmusok II.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 82,
+      "wordCount": 70,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.2733333333333333,
-      "characterCount": 863,
-      "nonWhitespaceCharacterCount": 749,
-      "readingTimeInMinutes": 0.30943396226415093,
-      "linkCount": 0,
+      "pageCount": 0.23333333333333334,
+      "characterCount": 754,
+      "nonWhitespaceCharacterCount": 653,
+      "readingTimeInMinutes": 0.2641509433962264,
+      "linkCount": 4,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820125716,
@@ -611,24 +426,34 @@
       "sizeInBytes": 918,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.2733333333333333,
-        "wordCount": 82,
-        "characterCount": 863,
-        "nonWhitespaceCharacterCount": 749
+        "pageCount": 0.23333333333333334,
+        "wordCount": 70,
+        "characterCount": 754,
+        "nonWhitespaceCharacterCount": 653
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "pmp"
+        ],
+        "tantargy": "PMP",
+        "tema": "Rendező algoritmusok II",
+        "feldolgozas": "temakor-index"
       }
     },
     "PMP/10 - Rendező algoritmusok I.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 81,
+      "wordCount": 69,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.27,
-      "characterCount": 852,
-      "nonWhitespaceCharacterCount": 739,
-      "readingTimeInMinutes": 0.30566037735849055,
-      "linkCount": 0,
+      "pageCount": 0.23,
+      "characterCount": 744,
+      "nonWhitespaceCharacterCount": 644,
+      "readingTimeInMinutes": 0.26037735849056604,
+      "linkCount": 4,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820125720,
@@ -636,24 +461,34 @@
       "sizeInBytes": 907,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.27,
-        "wordCount": 81,
-        "characterCount": 852,
-        "nonWhitespaceCharacterCount": 739
+        "pageCount": 0.23,
+        "wordCount": 69,
+        "characterCount": 744,
+        "nonWhitespaceCharacterCount": 644
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "pmp"
+        ],
+        "tantargy": "PMP",
+        "tema": "Rendező algoritmusok I",
+        "feldolgozas": "temakor-index"
       }
     },
     "PMP/09 - Tömbalgoritmusok II.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 76,
+      "wordCount": 65,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.25333333333333335,
-      "characterCount": 812,
-      "nonWhitespaceCharacterCount": 703,
-      "readingTimeInMinutes": 0.28679245283018867,
-      "linkCount": 0,
+      "pageCount": 0.21666666666666667,
+      "characterCount": 707,
+      "nonWhitespaceCharacterCount": 610,
+      "readingTimeInMinutes": 0.24528301886792453,
+      "linkCount": 5,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820125722,
@@ -661,24 +496,34 @@
       "sizeInBytes": 864,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.25333333333333335,
-        "wordCount": 76,
-        "characterCount": 812,
-        "nonWhitespaceCharacterCount": 703
+        "pageCount": 0.21666666666666667,
+        "wordCount": 65,
+        "characterCount": 707,
+        "nonWhitespaceCharacterCount": 610
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "pmp"
+        ],
+        "tantargy": "PMP",
+        "tema": "Tömbalgoritmusok II",
+        "feldolgozas": "temakor-index"
       }
     },
     "PMP/08 - Tömbalgoritmusok I.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 80,
+      "wordCount": 69,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.26666666666666666,
-      "characterCount": 865,
-      "nonWhitespaceCharacterCount": 753,
-      "readingTimeInMinutes": 0.3018867924528302,
-      "linkCount": 0,
+      "pageCount": 0.23,
+      "characterCount": 761,
+      "nonWhitespaceCharacterCount": 661,
+      "readingTimeInMinutes": 0.26037735849056604,
+      "linkCount": 4,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820125662,
@@ -686,24 +531,34 @@
       "sizeInBytes": 926,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.26666666666666666,
-        "wordCount": 80,
-        "characterCount": 865,
-        "nonWhitespaceCharacterCount": 753
+        "pageCount": 0.23,
+        "wordCount": 69,
+        "characterCount": 761,
+        "nonWhitespaceCharacterCount": 661
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "pmp"
+        ],
+        "tantargy": "PMP",
+        "tema": "Tömbalgoritmusok I",
+        "feldolgozas": "temakor-index"
       }
     },
     "PMP/07 - Érték- és referenciatípusok, paraméterátadás.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 83,
+      "wordCount": 70,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.27666666666666667,
-      "characterCount": 912,
-      "nonWhitespaceCharacterCount": 797,
-      "readingTimeInMinutes": 0.3132075471698113,
-      "linkCount": 0,
+      "pageCount": 0.23333333333333334,
+      "characterCount": 782,
+      "nonWhitespaceCharacterCount": 681,
+      "readingTimeInMinutes": 0.2641509433962264,
+      "linkCount": 4,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820125718,
@@ -711,24 +566,34 @@
       "sizeInBytes": 981,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.27666666666666667,
-        "wordCount": 83,
-        "characterCount": 912,
-        "nonWhitespaceCharacterCount": 797
+        "pageCount": 0.23333333333333334,
+        "wordCount": 70,
+        "characterCount": 782,
+        "nonWhitespaceCharacterCount": 681
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "pmp"
+        ],
+        "tantargy": "PMP",
+        "tema": "Érték- és referenciatípusok, paraméterátadás",
+        "feldolgozas": "temakor-index"
       }
     },
     "PMP/06 - Objektumorientált programozás, osztályok.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 85,
+      "wordCount": 73,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.2833333333333333,
-      "characterCount": 925,
-      "nonWhitespaceCharacterCount": 808,
-      "readingTimeInMinutes": 0.32075471698113206,
-      "linkCount": 0,
+      "pageCount": 0.24333333333333335,
+      "characterCount": 799,
+      "nonWhitespaceCharacterCount": 695,
+      "readingTimeInMinutes": 0.27547169811320754,
+      "linkCount": 4,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820125712,
@@ -736,24 +601,34 @@
       "sizeInBytes": 994,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.2833333333333333,
-        "wordCount": 85,
-        "characterCount": 925,
-        "nonWhitespaceCharacterCount": 808
+        "pageCount": 0.24333333333333335,
+        "wordCount": 73,
+        "characterCount": 799,
+        "nonWhitespaceCharacterCount": 695
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "pmp"
+        ],
+        "tantargy": "PMP",
+        "tema": "Objektumorientált programozás, osztályok",
+        "feldolgozas": "temakor-index"
       }
     },
     "PMP/05 - Fájlok és könyvtárak, OOP bevezetés.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 86,
+      "wordCount": 72,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.2866666666666667,
-      "characterCount": 904,
-      "nonWhitespaceCharacterCount": 786,
-      "readingTimeInMinutes": 0.32452830188679244,
-      "linkCount": 0,
+      "pageCount": 0.24,
+      "characterCount": 783,
+      "nonWhitespaceCharacterCount": 680,
+      "readingTimeInMinutes": 0.27169811320754716,
+      "linkCount": 4,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820125709,
@@ -761,24 +636,34 @@
       "sizeInBytes": 970,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.2866666666666667,
-        "wordCount": 86,
-        "characterCount": 904,
-        "nonWhitespaceCharacterCount": 786
+        "pageCount": 0.24,
+        "wordCount": 72,
+        "characterCount": 783,
+        "nonWhitespaceCharacterCount": 680
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "pmp"
+        ],
+        "tantargy": "PMP",
+        "tema": "Fájlok és könyvtárak, OOP bevezetés",
+        "feldolgozas": "temakor-index"
       }
     },
     "PMP/04 - Karakterek és karakterláncok.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 84,
+      "wordCount": 72,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.28,
-      "characterCount": 873,
-      "nonWhitespaceCharacterCount": 757,
-      "readingTimeInMinutes": 0.3169811320754717,
-      "linkCount": 0,
+      "pageCount": 0.24,
+      "characterCount": 759,
+      "nonWhitespaceCharacterCount": 656,
+      "readingTimeInMinutes": 0.27169811320754716,
+      "linkCount": 4,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820125719,
@@ -786,24 +671,34 @@
       "sizeInBytes": 937,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.28,
-        "wordCount": 84,
-        "characterCount": 873,
-        "nonWhitespaceCharacterCount": 757
+        "pageCount": 0.24,
+        "wordCount": 72,
+        "characterCount": 759,
+        "nonWhitespaceCharacterCount": 656
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "pmp"
+        ],
+        "tantargy": "PMP",
+        "tema": "Karakterek és karakterláncok",
+        "feldolgozas": "temakor-index"
       }
     },
     "PMP/03 - Tömbök és listák.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 80,
+      "wordCount": 68,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.26666666666666666,
-      "characterCount": 828,
-      "nonWhitespaceCharacterCount": 715,
-      "readingTimeInMinutes": 0.3018867924528302,
-      "linkCount": 0,
+      "pageCount": 0.22666666666666666,
+      "characterCount": 726,
+      "nonWhitespaceCharacterCount": 626,
+      "readingTimeInMinutes": 0.25660377358490566,
+      "linkCount": 5,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820125713,
@@ -811,24 +706,34 @@
       "sizeInBytes": 889,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.26666666666666666,
-        "wordCount": 80,
-        "characterCount": 828,
-        "nonWhitespaceCharacterCount": 715
+        "pageCount": 0.22666666666666666,
+        "wordCount": 68,
+        "characterCount": 726,
+        "nonWhitespaceCharacterCount": 626
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "pmp"
+        ],
+        "tantargy": "PMP",
+        "tema": "Tömbök és listák",
+        "feldolgozas": "temakor-index"
       }
     },
     "PMP/02 - Ciklusok és matematikai függvények.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 85,
+      "wordCount": 72,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.2833333333333333,
-      "characterCount": 884,
-      "nonWhitespaceCharacterCount": 767,
-      "readingTimeInMinutes": 0.32075471698113206,
-      "linkCount": 0,
+      "pageCount": 0.24,
+      "characterCount": 764,
+      "nonWhitespaceCharacterCount": 661,
+      "readingTimeInMinutes": 0.27169811320754716,
+      "linkCount": 4,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820125677,
@@ -836,24 +741,34 @@
       "sizeInBytes": 952,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.2833333333333333,
-        "wordCount": 85,
-        "characterCount": 884,
-        "nonWhitespaceCharacterCount": 767
+        "pageCount": 0.24,
+        "wordCount": 72,
+        "characterCount": 764,
+        "nonWhitespaceCharacterCount": 661
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "pmp"
+        ],
+        "tantargy": "PMP",
+        "tema": "Ciklusok és matematikai függvények",
+        "feldolgozas": "temakor-index"
       }
     },
     "PMP/01 - Utasítások, változók és elágazások.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 86,
+      "wordCount": 73,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.2866666666666667,
-      "characterCount": 896,
-      "nonWhitespaceCharacterCount": 779,
-      "readingTimeInMinutes": 0.32452830188679244,
-      "linkCount": 0,
+      "pageCount": 0.24333333333333335,
+      "characterCount": 776,
+      "nonWhitespaceCharacterCount": 673,
+      "readingTimeInMinutes": 0.27547169811320754,
+      "linkCount": 3,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820125703,
@@ -861,10 +776,20 @@
       "sizeInBytes": 968,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.2866666666666667,
-        "wordCount": 86,
-        "characterCount": 896,
-        "nonWhitespaceCharacterCount": 779
+        "pageCount": 0.24333333333333335,
+        "wordCount": 73,
+        "characterCount": 776,
+        "nonWhitespaceCharacterCount": 673
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "pmp"
+        ],
+        "tantargy": "PMP",
+        "tema": "Utasítások, változók és elágazások",
+        "feldolgozas": "temakor-index"
       }
     },
     "PMP/00 - PMP áttekintés.md": {
@@ -878,7 +803,7 @@
       "characterCount": 865,
       "nonWhitespaceCharacterCount": 756,
       "readingTimeInMinutes": 0.33962264150943394,
-      "linkCount": 0,
+      "linkCount": 13,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820125710,
@@ -890,6 +815,381 @@
         "wordCount": 90,
         "characterCount": 865,
         "nonWhitespaceCharacterCount": 756
+      }
+    },
+    "MAI/10 - Elemi függvények.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 69,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.23,
+      "characterCount": 742,
+      "nonWhitespaceCharacterCount": 643,
+      "readingTimeInMinutes": 0.26037735849056604,
+      "linkCount": 3,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798820082279,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 908,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.23,
+        "wordCount": 69,
+        "characterCount": 742,
+        "nonWhitespaceCharacterCount": 643
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "mai"
+        ],
+        "tantargy": "MAI",
+        "tema": "Elemi függvények",
+        "feldolgozas": "temakor-index"
+      }
+    },
+    "MAI/09 - Függvények és tulajdonságaik.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 63,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.21,
+      "characterCount": 694,
+      "nonWhitespaceCharacterCount": 599,
+      "readingTimeInMinutes": 0.23773584905660378,
+      "linkCount": 5,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798820082305,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 864,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.21,
+        "wordCount": 63,
+        "characterCount": 694,
+        "nonWhitespaceCharacterCount": 599
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "mai"
+        ],
+        "tantargy": "MAI",
+        "tema": "Függvények és tulajdonságaik",
+        "feldolgozas": "temakor-index"
+      }
+    },
+    "MAI/08 - Halmazok.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 67,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.22333333333333333,
+      "characterCount": 730,
+      "nonWhitespaceCharacterCount": 632,
+      "readingTimeInMinutes": 0.2528301886792453,
+      "linkCount": 4,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798820082305,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 880,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.22333333333333333,
+        "wordCount": 67,
+        "characterCount": 730,
+        "nonWhitespaceCharacterCount": 632
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "mai"
+        ],
+        "tantargy": "MAI",
+        "tema": "Halmazok",
+        "feldolgozas": "temakor-index"
+      }
+    },
+    "MAI/07 - Komplex számok.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 67,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.22333333333333333,
+      "characterCount": 716,
+      "nonWhitespaceCharacterCount": 618,
+      "readingTimeInMinutes": 0.2528301886792453,
+      "linkCount": 4,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798820082311,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 871,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.22333333333333333,
+        "wordCount": 67,
+        "characterCount": 716,
+        "nonWhitespaceCharacterCount": 618
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "mai"
+        ],
+        "tantargy": "MAI",
+        "tema": "Komplex számok",
+        "feldolgozas": "temakor-index"
+      }
+    },
+    "MAI/06 - Egyenes és sík.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 65,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.21666666666666667,
+      "characterCount": 703,
+      "nonWhitespaceCharacterCount": 606,
+      "readingTimeInMinutes": 0.24528301886792453,
+      "linkCount": 5,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798820082313,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 855,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.21666666666666667,
+        "wordCount": 65,
+        "characterCount": 703,
+        "nonWhitespaceCharacterCount": 606
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "mai"
+        ],
+        "tantargy": "MAI",
+        "tema": "Egyenes és sík",
+        "feldolgozas": "temakor-index"
+      }
+    },
+    "MAI/05 - Vektoriális szorzat.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 63,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.21,
+      "characterCount": 686,
+      "nonWhitespaceCharacterCount": 591,
+      "readingTimeInMinutes": 0.23773584905660378,
+      "linkCount": 5,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798820082266,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 842,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.21,
+        "wordCount": 63,
+        "characterCount": 686,
+        "nonWhitespaceCharacterCount": 591
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "mai"
+        ],
+        "tantargy": "MAI",
+        "tema": "Vektoriális szorzat",
+        "feldolgozas": "temakor-index"
+      }
+    },
+    "MAI/04 - Skaláris szorzat.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 61,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.20333333333333334,
+      "characterCount": 685,
+      "nonWhitespaceCharacterCount": 592,
+      "readingTimeInMinutes": 0.23018867924528302,
+      "linkCount": 5,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798820082310,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 836,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.20333333333333334,
+        "wordCount": 61,
+        "characterCount": 685,
+        "nonWhitespaceCharacterCount": 592
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "mai"
+        ],
+        "tantargy": "MAI",
+        "tema": "Skaláris szorzat",
+        "feldolgozas": "temakor-index"
+      }
+    },
+    "MAI/03 - Trigonometria.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 61,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.20333333333333334,
+      "characterCount": 686,
+      "nonWhitespaceCharacterCount": 593,
+      "readingTimeInMinutes": 0.23018867924528302,
+      "linkCount": 5,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798820082313,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 833,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.20333333333333334,
+        "wordCount": 61,
+        "characterCount": 686,
+        "nonWhitespaceCharacterCount": 593
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "mai"
+        ],
+        "tantargy": "MAI",
+        "tema": "Trigonometria",
+        "feldolgozas": "temakor-index"
+      }
+    },
+    "MAI/02 - Vektorok.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 64,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.21333333333333335,
+      "characterCount": 701,
+      "nonWhitespaceCharacterCount": 605,
+      "readingTimeInMinutes": 0.24150943396226415,
+      "linkCount": 5,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798820082300,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 848,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.21333333333333335,
+        "wordCount": 64,
+        "characterCount": 701,
+        "nonWhitespaceCharacterCount": 605
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "mai"
+        ],
+        "tantargy": "MAI",
+        "tema": "Vektorok",
+        "feldolgozas": "temakor-index"
+      }
+    },
+    "MAI/01 - Valós számok, hatványozás és gyökvonás.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 152,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.5066666666666667,
+      "characterCount": 1332,
+      "nonWhitespaceCharacterCount": 1148,
+      "readingTimeInMinutes": 0.5735849056603773,
+      "linkCount": 4,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798820082305,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 1571,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.5066666666666667,
+        "wordCount": 152,
+        "characterCount": 1332,
+        "nonWhitespaceCharacterCount": 1148
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "mai"
+        ],
+        "tantargy": "MAI",
+        "tema": "Valós számok, hatványozás és gyökvonás",
+        "feldolgozas": "ellenorzott-reszlet"
+      }
+    },
+    "MAI/00 - MAI áttekintés.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 69,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.23,
+      "characterCount": 683,
+      "nonWhitespaceCharacterCount": 595,
+      "readingTimeInMinutes": 0.26037735849056604,
+      "linkCount": 10,
+      "embedCount": 1,
+      "aliases": null,
+      "createdDate": 1798820082305,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 722,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.23,
+        "wordCount": 69,
+        "characterCount": 683,
+        "nonWhitespaceCharacterCount": 595
       }
     },
     "OLVASS_EL.md": {
@@ -917,6 +1217,146 @@
         "nonWhitespaceCharacterCount": 680
       }
     },
+    "IMA/12 - Kombinatorika.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 66,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.22,
+      "characterCount": 727,
+      "nonWhitespaceCharacterCount": 631,
+      "readingTimeInMinutes": 0.2490566037735849,
+      "linkCount": 3,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798820035107,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 883,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.22,
+        "wordCount": 66,
+        "characterCount": 727,
+        "nonWhitespaceCharacterCount": 631
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "ima"
+        ],
+        "tantargy": "IMA",
+        "tema": "Kombinatorika",
+        "feldolgozas": "temakor-index"
+      }
+    },
+    "IMA/11 - Predikátumlogika.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 65,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.21666666666666667,
+      "characterCount": 732,
+      "nonWhitespaceCharacterCount": 636,
+      "readingTimeInMinutes": 0.24528301886792453,
+      "linkCount": 4,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798820035080,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 889,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.21666666666666667,
+        "wordCount": 65,
+        "characterCount": 732,
+        "nonWhitespaceCharacterCount": 636
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "ima"
+        ],
+        "tantargy": "IMA",
+        "tema": "Predikátumlogika",
+        "feldolgozas": "temakor-index"
+      }
+    },
+    "IMA/10 - Logikai következtetések.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 66,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.22,
+      "characterCount": 735,
+      "nonWhitespaceCharacterCount": 638,
+      "readingTimeInMinutes": 0.2490566037735849,
+      "linkCount": 4,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798820035110,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 901,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.22,
+        "wordCount": 66,
+        "characterCount": 735,
+        "nonWhitespaceCharacterCount": 638
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "ima"
+        ],
+        "tantargy": "IMA",
+        "tema": "Logikai következtetések",
+        "feldolgozas": "temakor-index"
+      }
+    },
+    "IMA/09 - Logikai formulák.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 66,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.22,
+      "characterCount": 735,
+      "nonWhitespaceCharacterCount": 638,
+      "readingTimeInMinutes": 0.2490566037735849,
+      "linkCount": 4,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798820035063,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 893,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.22,
+        "wordCount": 66,
+        "characterCount": 735,
+        "nonWhitespaceCharacterCount": 638
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "ima"
+        ],
+        "tantargy": "IMA",
+        "tema": "Logikai formulák",
+        "feldolgozas": "temakor-index"
+      }
+    },
     "IMA/08 - Kijelentéslogika.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -936,10 +1376,10 @@
       "sizeInBytes": 896,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.25333333333333335,
-        "wordCount": 76,
-        "characterCount": 841,
-        "nonWhitespaceCharacterCount": 733
+        "pageCount": 0.22,
+        "wordCount": 66,
+        "characterCount": 739,
+        "nonWhitespaceCharacterCount": 642
       },
       "frontmatter": {
         "tags": [
@@ -952,118 +1392,18 @@
         "feldolgozas": "temakor-index"
       }
     },
-    "IMA/12 - Kombinatorika.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 76,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.25333333333333335,
-      "characterCount": 826,
-      "nonWhitespaceCharacterCount": 719,
-      "readingTimeInMinutes": 0.28679245283018867,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820035107,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 883,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.25333333333333335,
-        "wordCount": 76,
-        "characterCount": 826,
-        "nonWhitespaceCharacterCount": 719
-      }
-    },
-    "IMA/11 - Predikátumlogika.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 75,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.25,
-      "characterCount": 834,
-      "nonWhitespaceCharacterCount": 727,
-      "readingTimeInMinutes": 0.2830188679245283,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820035080,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 889,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.25,
-        "wordCount": 75,
-        "characterCount": 834,
-        "nonWhitespaceCharacterCount": 727
-      }
-    },
-    "IMA/10 - Logikai következtetések.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 77,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.25666666666666665,
-      "characterCount": 844,
-      "nonWhitespaceCharacterCount": 735,
-      "readingTimeInMinutes": 0.29056603773584905,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820035110,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 901,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.25666666666666665,
-        "wordCount": 77,
-        "characterCount": 844,
-        "nonWhitespaceCharacterCount": 735
-      }
-    },
-    "IMA/09 - Logikai formulák.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 77,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.25666666666666665,
-      "characterCount": 837,
-      "nonWhitespaceCharacterCount": 728,
-      "readingTimeInMinutes": 0.29056603773584905,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820035063,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 893,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.25666666666666665,
-        "wordCount": 77,
-        "characterCount": 837,
-        "nonWhitespaceCharacterCount": 728
-      }
-    },
     "IMA/07 - Lineáris egyenletrendszerek.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 76,
+      "wordCount": 65,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.25333333333333335,
-      "characterCount": 849,
-      "nonWhitespaceCharacterCount": 741,
-      "readingTimeInMinutes": 0.28679245283018867,
-      "linkCount": 0,
+      "pageCount": 0.21666666666666667,
+      "characterCount": 736,
+      "nonWhitespaceCharacterCount": 640,
+      "readingTimeInMinutes": 0.24528301886792453,
+      "linkCount": 4,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820035119,
@@ -1071,49 +1411,34 @@
       "sizeInBytes": 904,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.25333333333333335,
-        "wordCount": 76,
-        "characterCount": 849,
-        "nonWhitespaceCharacterCount": 741
-      }
-    },
-    "IMA/06 - Determinánsok.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 75,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.25,
-      "characterCount": 832,
-      "nonWhitespaceCharacterCount": 725,
-      "readingTimeInMinutes": 0.2830188679245283,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820035100,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 887,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.25,
-        "wordCount": 75,
-        "characterCount": 832,
-        "nonWhitespaceCharacterCount": 725
+        "pageCount": 0.21666666666666667,
+        "wordCount": 65,
+        "characterCount": 736,
+        "nonWhitespaceCharacterCount": 640
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "ima"
+        ],
+        "tantargy": "IMA",
+        "tema": "Lineáris egyenletrendszerek",
+        "feldolgozas": "temakor-index"
       }
     },
     "IMA/05 - Mátrixalgebra.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 71,
+      "wordCount": 61,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.23666666666666666,
-      "characterCount": 800,
-      "nonWhitespaceCharacterCount": 696,
-      "readingTimeInMinutes": 0.2679245283018868,
-      "linkCount": 0,
+      "pageCount": 0.20333333333333334,
+      "characterCount": 701,
+      "nonWhitespaceCharacterCount": 608,
+      "readingTimeInMinutes": 0.23018867924528302,
+      "linkCount": 5,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820035105,
@@ -1121,24 +1446,69 @@
       "sizeInBytes": 853,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.23666666666666666,
-        "wordCount": 71,
-        "characterCount": 800,
-        "nonWhitespaceCharacterCount": 696
+        "pageCount": 0.20333333333333334,
+        "wordCount": 61,
+        "characterCount": 701,
+        "nonWhitespaceCharacterCount": 608
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "ima"
+        ],
+        "tantargy": "IMA",
+        "tema": "Mátrixalgebra",
+        "feldolgozas": "temakor-index"
+      }
+    },
+    "IMA/06 - Determinánsok.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 65,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.21666666666666667,
+      "characterCount": 733,
+      "nonWhitespaceCharacterCount": 637,
+      "readingTimeInMinutes": 0.24528301886792453,
+      "linkCount": 4,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798820035100,
+      "modifiedDate": 1798816214000,
+      "sizeInBytes": 887,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.21666666666666667,
+        "wordCount": 65,
+        "characterCount": 733,
+        "nonWhitespaceCharacterCount": 637
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "ima"
+        ],
+        "tantargy": "IMA",
+        "tema": "Determinánsok",
+        "feldolgozas": "temakor-index"
       }
     },
     "IMA/04 - Bizonyítási módszerek.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 78,
+      "wordCount": 67,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.26,
-      "characterCount": 842,
-      "nonWhitespaceCharacterCount": 732,
-      "readingTimeInMinutes": 0.2943396226415094,
-      "linkCount": 0,
+      "pageCount": 0.22333333333333333,
+      "characterCount": 735,
+      "nonWhitespaceCharacterCount": 637,
+      "readingTimeInMinutes": 0.2528301886792453,
+      "linkCount": 4,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820035116,
@@ -1146,24 +1516,34 @@
       "sizeInBytes": 902,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.26,
-        "wordCount": 78,
-        "characterCount": 842,
-        "nonWhitespaceCharacterCount": 732
+        "pageCount": 0.22333333333333333,
+        "wordCount": 67,
+        "characterCount": 735,
+        "nonWhitespaceCharacterCount": 637
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "ima"
+        ],
+        "tantargy": "IMA",
+        "tema": "Bizonyítási módszerek",
+        "feldolgozas": "temakor-index"
       }
     },
     "IMA/03 - Sorozatok és rekurzió.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 76,
+      "wordCount": 64,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.25333333333333335,
-      "characterCount": 816,
-      "nonWhitespaceCharacterCount": 707,
-      "readingTimeInMinutes": 0.28679245283018867,
-      "linkCount": 0,
+      "pageCount": 0.21333333333333335,
+      "characterCount": 709,
+      "nonWhitespaceCharacterCount": 613,
+      "readingTimeInMinutes": 0.24150943396226415,
+      "linkCount": 5,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820035117,
@@ -1171,24 +1551,34 @@
       "sizeInBytes": 872,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.25333333333333335,
-        "wordCount": 76,
-        "characterCount": 816,
-        "nonWhitespaceCharacterCount": 707
+        "pageCount": 0.21333333333333335,
+        "wordCount": 64,
+        "characterCount": 709,
+        "nonWhitespaceCharacterCount": 613
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "ima"
+        ],
+        "tantargy": "IMA",
+        "tema": "Sorozatok és rekurzió",
+        "feldolgozas": "temakor-index"
       }
     },
     "IMA/02 - Számelmélet.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 78,
+      "wordCount": 68,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.26,
-      "characterCount": 840,
-      "nonWhitespaceCharacterCount": 730,
-      "readingTimeInMinutes": 0.2943396226415094,
-      "linkCount": 0,
+      "pageCount": 0.22666666666666666,
+      "characterCount": 743,
+      "nonWhitespaceCharacterCount": 644,
+      "readingTimeInMinutes": 0.25660377358490566,
+      "linkCount": 4,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820035113,
@@ -1196,24 +1586,34 @@
       "sizeInBytes": 903,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.26,
-        "wordCount": 78,
-        "characterCount": 840,
-        "nonWhitespaceCharacterCount": 730
+        "pageCount": 0.22666666666666666,
+        "wordCount": 68,
+        "characterCount": 743,
+        "nonWhitespaceCharacterCount": 644
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "ima"
+        ],
+        "tantargy": "IMA",
+        "tema": "Számelmélet",
+        "feldolgozas": "temakor-index"
       }
     },
     "IMA/01 - Számrendszerek és számábrázolás.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 81,
+      "wordCount": 69,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.27,
-      "characterCount": 867,
-      "nonWhitespaceCharacterCount": 755,
-      "readingTimeInMinutes": 0.30566037735849055,
-      "linkCount": 0,
+      "pageCount": 0.23,
+      "characterCount": 750,
+      "nonWhitespaceCharacterCount": 651,
+      "readingTimeInMinutes": 0.26037735849056604,
+      "linkCount": 3,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1798820035105,
@@ -1221,10 +1621,20 @@
       "sizeInBytes": 936,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.27,
-        "wordCount": 81,
-        "characterCount": 867,
-        "nonWhitespaceCharacterCount": 755
+        "pageCount": 0.23,
+        "wordCount": 69,
+        "characterCount": 750,
+        "nonWhitespaceCharacterCount": 651
+      },
+      "frontmatter": {
+        "tags": [
+          "oe",
+          "2026-27-1",
+          "ima"
+        ],
+        "tantargy": "IMA",
+        "tema": "Számrendszerek és számábrázolás",
+        "feldolgozas": "temakor-index"
       }
     },
     "IMA/00 - IMA áttekintés.md": {
@@ -1238,8 +1648,8 @@
       "characterCount": 766,
       "nonWhitespaceCharacterCount": 674,
       "readingTimeInMinutes": 0.2679245283018868,
-      "linkCount": 0,
-      "embedCount": 0,
+      "linkCount": 12,
+      "embedCount": 1,
       "aliases": null,
       "createdDate": 1798820035110,
       "modifiedDate": 1798816214000,
@@ -1250,6 +1660,49 @@
         "wordCount": 71,
         "characterCount": 766,
         "nonWhitespaceCharacterCount": 674
+      }
+    },
+    "Fizika/Önellenörző tesztek/06. Önellenőrző Teszt.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 629,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 2.0966666666666667,
+      "characterCount": 5067,
+      "nonWhitespaceCharacterCount": 4243,
+      "readingTimeInMinutes": 2.3735849056603775,
+      "linkCount": 12,
+      "embedCount": 0,
+      "aliases": [
+        "6. önellenőrző teszt",
+        "Rezgések és hullámok"
+      ],
+      "createdDate": 1796589525822,
+      "modifiedDate": 1797372792000,
+      "sizeInBytes": 5831,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 2.0966666666666667,
+        "wordCount": 629,
+        "characterCount": 5067,
+        "nonWhitespaceCharacterCount": 4243
+      },
+      "frontmatter": {
+        "title": "06. Önellenőrző Teszt – Rezgések és hullámok",
+        "aliases": [
+          "6. önellenőrző teszt",
+          "Rezgések és hullámok"
+        ],
+        "tags": [
+          "fizika",
+          "onellenorzo-teszt",
+          "rezgesek",
+          "hullamok"
+        ],
+        "type": "önellenőrző-teszt",
+        "topic": "Harmonikus rezgés, hullámok, interferencia, rezonancia"
       }
     },
     "Fizika/Önellenörző tesztek/12. Önellenőrző Teszt.md": {
@@ -1463,49 +1916,6 @@
         ],
         "type": "önellenőrző-teszt",
         "topic": "Statikai egyensúly, merev test, igénybevételek, rugalmas deformáció"
-      }
-    },
-    "Fizika/Önellenörző tesztek/06. Önellenőrző Teszt.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 629,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 2.0966666666666667,
-      "characterCount": 5067,
-      "nonWhitespaceCharacterCount": 4243,
-      "readingTimeInMinutes": 2.3735849056603775,
-      "linkCount": 12,
-      "embedCount": 0,
-      "aliases": [
-        "6. önellenőrző teszt",
-        "Rezgések és hullámok"
-      ],
-      "createdDate": 1796589525822,
-      "modifiedDate": 1797372792000,
-      "sizeInBytes": 5831,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 2.0966666666666667,
-        "wordCount": 629,
-        "characterCount": 5067,
-        "nonWhitespaceCharacterCount": 4243
-      },
-      "frontmatter": {
-        "title": "06. Önellenőrző Teszt – Rezgések és hullámok",
-        "aliases": [
-          "6. önellenőrző teszt",
-          "Rezgések és hullámok"
-        ],
-        "tags": [
-          "fizika",
-          "onellenorzo-teszt",
-          "rezgesek",
-          "hullamok"
-        ],
-        "type": "önellenőrző-teszt",
-        "topic": "Harmonikus rezgés, hullámok, interferencia, rezonancia"
       }
     },
     "Fizika/Önellenörző tesztek/05. Önellenőrző Teszt.md": {
@@ -1724,339 +2134,79 @@
         "topic": "Fizikai alapok, mérés, modellezés"
       }
     },
-    "Fizika/Elmélet/12 - Fénytan.md": {
-      "isCountable": true,
+    "Excalidraw/MAI - Kapcsolati térkép.excalidraw.md": {
+      "isCountable": false,
       "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 67,
+      "noteCount": 0,
+      "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.22333333333333333,
-      "characterCount": 734,
-      "nonWhitespaceCharacterCount": 637,
-      "readingTimeInMinutes": 0.2528301886792453,
-      "linkCount": 3,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798819950951,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 892,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.25666666666666665,
-        "wordCount": 77,
-        "characterCount": 833,
-        "nonWhitespaceCharacterCount": 725
-      },
-      "frontmatter": {
-        "tags": [
-          "oe",
-          "2026-27-1",
-          "fizika"
-        ],
-        "tantargy": "Fizika",
-        "tema": "Fénytan",
-        "feldolgozas": "temakor-index"
-      }
-    },
-    "Fizika/Elmélet/11 - Elektromosságtan III.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 77,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.25666666666666665,
-      "characterCount": 850,
-      "nonWhitespaceCharacterCount": 741,
-      "readingTimeInMinutes": 0.29056603773584905,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798819950955,
+      "aliases": [],
+      "createdDate": 1798820312276,
       "modifiedDate": 1798816214000,
-      "sizeInBytes": 905,
+      "sizeInBytes": 15778,
       "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.25666666666666665,
-        "wordCount": 77,
-        "characterCount": 850,
-        "nonWhitespaceCharacterCount": 741
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0
       }
     },
-    "Fizika/Elmélet/10 - Elektromosságtan II.md": {
-      "isCountable": true,
+    "Excalidraw/IMA - Kapcsolati térkép.excalidraw.md": {
+      "isCountable": false,
       "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 78,
+      "noteCount": 0,
+      "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.26,
-      "characterCount": 860,
-      "nonWhitespaceCharacterCount": 750,
-      "readingTimeInMinutes": 0.2943396226415094,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798819950951,
+      "aliases": [],
+      "createdDate": 1798820312250,
       "modifiedDate": 1798816214000,
-      "sizeInBytes": 915,
+      "sizeInBytes": 19006,
       "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.26,
-        "wordCount": 78,
-        "characterCount": 860,
-        "nonWhitespaceCharacterCount": 750
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0
       }
     },
-    "Fizika/Elmélet/09 - Elektromosságtan I.md": {
-      "isCountable": true,
+    "Excalidraw/Fizika - Kapcsolati térkép.excalidraw.md": {
+      "isCountable": false,
       "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 77,
+      "noteCount": 0,
+      "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.25666666666666665,
-      "characterCount": 844,
-      "nonWhitespaceCharacterCount": 735,
-      "readingTimeInMinutes": 0.29056603773584905,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798819950945,
+      "aliases": [],
+      "createdDate": 1798820312270,
       "modifiedDate": 1798816214000,
-      "sizeInBytes": 899,
+      "sizeInBytes": 18930,
       "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.25666666666666665,
-        "wordCount": 77,
-        "characterCount": 844,
-        "nonWhitespaceCharacterCount": 735
-      }
-    },
-    "Fizika/Elmélet/08 - Hőtan.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 75,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.25,
-      "characterCount": 819,
-      "nonWhitespaceCharacterCount": 712,
-      "readingTimeInMinutes": 0.2830188679245283,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798819950957,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 873,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.25,
-        "wordCount": 75,
-        "characterCount": 819,
-        "nonWhitespaceCharacterCount": 712
-      }
-    },
-    "Fizika/Elmélet/05 - Periodikus mozgások.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 72,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.24,
-      "characterCount": 802,
-      "nonWhitespaceCharacterCount": 697,
-      "readingTimeInMinutes": 0.27169811320754716,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798819950941,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 850,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.24,
-        "wordCount": 72,
-        "characterCount": 802,
-        "nonWhitespaceCharacterCount": 697
-      }
-    },
-    "Fizika/Elmélet/07 - Statika.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 70,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.23333333333333334,
-      "characterCount": 773,
-      "nonWhitespaceCharacterCount": 670,
-      "readingTimeInMinutes": 0.2641509433962264,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798819950950,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 821,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.23333333333333334,
-        "wordCount": 70,
-        "characterCount": 773,
-        "nonWhitespaceCharacterCount": 670
-      }
-    },
-    "Fizika/Elmélet/06 - Energia.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 75,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.25,
-      "characterCount": 824,
-      "nonWhitespaceCharacterCount": 717,
-      "readingTimeInMinutes": 0.2830188679245283,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798819950948,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 876,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.25,
-        "wordCount": 75,
-        "characterCount": 824,
-        "nonWhitespaceCharacterCount": 717
-      }
-    },
-    "Fizika/Elmélet/04 - Kinematika II.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 78,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.26,
-      "characterCount": 841,
-      "nonWhitespaceCharacterCount": 731,
-      "readingTimeInMinutes": 0.2943396226415094,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798819950951,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 893,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.26,
-        "wordCount": 78,
-        "characterCount": 841,
-        "nonWhitespaceCharacterCount": 731
-      }
-    },
-    "Fizika/Elmélet/03 - Kinematika I.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 74,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.24666666666666667,
-      "characterCount": 807,
-      "nonWhitespaceCharacterCount": 700,
-      "readingTimeInMinutes": 0.2792452830188679,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798819950904,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 853,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.24666666666666667,
-        "wordCount": 74,
-        "characterCount": 807,
-        "nonWhitespaceCharacterCount": 700
-      }
-    },
-    "Fizika/Elmélet/02 - Matematikai fizika alapjai.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 75,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.25,
-      "characterCount": 823,
-      "nonWhitespaceCharacterCount": 715,
-      "readingTimeInMinutes": 0.2830188679245283,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798819950915,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 869,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.25,
-        "wordCount": 75,
-        "characterCount": 823,
-        "nonWhitespaceCharacterCount": 715
-      }
-    },
-    "Fizika/Elmélet/01 - Fizikai alapfogalmak.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 80,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.26666666666666666,
-      "characterCount": 860,
-      "nonWhitespaceCharacterCount": 748,
-      "readingTimeInMinutes": 0.3018867924528302,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798819950945,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 917,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.26666666666666666,
-        "wordCount": 80,
-        "characterCount": 860,
-        "nonWhitespaceCharacterCount": 748
-      }
-    },
-    "Fizika/Elmélet/00 - Fizika áttekintés.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 72,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.24,
-      "characterCount": 760,
-      "nonWhitespaceCharacterCount": 667,
-      "readingTimeInMinutes": 0.27169811320754716,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798819950943,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 787,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.24,
-        "wordCount": 72,
-        "characterCount": 760,
-        "nonWhitespaceCharacterCount": 667
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0
       }
     },
     "00 - Kezdőlap.md": {
@@ -2082,81 +2232,6 @@
         "wordCount": 98,
         "characterCount": 1005,
         "nonWhitespaceCharacterCount": 868
-      }
-    },
-    "Excalidraw/Fizika - Kapcsolati térkép.excalidraw.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 57,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.19,
-      "characterCount": 18910,
-      "nonWhitespaceCharacterCount": 18843,
-      "readingTimeInMinutes": 0.21509433962264152,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820312270,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 18930,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0
-      }
-    },
-    "Excalidraw/IMA - Kapcsolati térkép.excalidraw.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 55,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.18333333333333332,
-      "characterCount": 18941,
-      "nonWhitespaceCharacterCount": 18876,
-      "readingTimeInMinutes": 0.20754716981132076,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1798820312250,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 19006,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0
-      }
-    },
-    "Excalidraw/MAI - Kapcsolati térkép.excalidraw.md": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1798820312276,
-      "modifiedDate": 1798816214000,
-      "sizeInBytes": 15778,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0
       }
     }
   }

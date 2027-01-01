@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IMA/02 - Számelmélet.md",
+                "file": "00 - Kezdőlap.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "02 - Számelmélet"
+              "title": "00 - Kezdőlap"
             }
           }
         ]
@@ -216,6 +219,22 @@
   },
   "active": "fb23a43dabff9d93",
   "lastOpenFiles": [
+    "Fizika/Jegyzetek/12 - Fénytan.md",
+    "Fizika/Jegyzetek/11 - Elektromosságtan III.md",
+    "Fizika/Jegyzetek/10 - Elektromosságtan II.md",
+    "Fizika/Jegyzetek/09 - Elektromosságtan I.md",
+    "Fizika/Jegyzetek/08 - Hőtan.md",
+    "Fizika/Jegyzetek/07 - Statika.md",
+    "Fizika/Jegyzetek/06 - Energia.md",
+    "Fizika/Jegyzetek/05 - Periodikus mozgások.md",
+    "Fizika/Jegyzetek/04 - Kinematika II.md",
+    "Fizika/Jegyzetek/02 - Matematikai fizika alapjai.md",
+    "Fizika/Jegyzetek/03 - Kinematika I.md",
+    "Fizika/Jegyzetek/00 - Fizika áttekintés.md",
+    "Fizika/Jegyzetek/01 - Fizikai alapfogalmak.md",
+    "Fizika/Jegyzetek",
+    "OLVASS_EL.md",
+    "IMA/02 - Számelmélet.md",
     "IMA/01 - Számrendszerek és számábrázolás.md",
     "IMA/00 - IMA áttekintés.md",
     "Excalidraw/MAI - Kapcsolati térkép.excalidraw.md",
@@ -228,21 +247,6 @@
     "Fizika/Elmélet/08 - Hőtan.md",
     "Fizika/Elmélet/07 - Statika.md",
     "Fizika/Elmélet/06 - Energia.md",
-    "Fizika/Elmélet/05 - Periodikus mozgások.md",
-    "Fizika/Elmélet/04 - Kinematika II.md",
-    "Fizika/Elmélet/03 - Kinematika I.md",
-    "Fizika/Elmélet/02 - Matematikai fizika alapjai.md",
-    "Fizika/Elmélet/01 - Fizikai alapfogalmak.md",
-    "Fizika/Elmélet/00 - Fizika áttekintés.md",
-    "Fizika/Önellenörző tesztek/09. Önellenőrző Teszt.md",
-    "Fizika/Önellenörző tesztek/08. Önellenőrző Teszt.md",
-    "Fizika/Önellenörző tesztek/06. Önellenőrző Teszt.md",
-    "Fizika/Önellenörző tesztek/01. Önellenőrző Teszt.md",
-    "Fizika/Önellenörző tesztek/02. Önellenőrző Teszt.md",
-    "Fizika/Önellenörző tesztek/03. Önellenőrző Teszt.md",
-    "Fizika/Önellenörző tesztek/04. Önellenőrző Teszt.md",
-    "Fizika/Önellenörző tesztek/05. Önellenőrző Teszt.md",
-    "Fizika/Önellenörző tesztek/07. Önellenőrző Teszt.md",
     "Fizika/Önellenörző tesztek",
     "Matematikai alapismeretek/Gyakorlat",
     "Matematikai alapismeretek/Elmélet",
@@ -251,7 +255,6 @@
     "Fizika/Gyakorlat",
     "Az informatika matematikai alapjai/Elmélet",
     "Az informatika matematikai alapjai/Gyakorlat",
-    "Matematikai alapismeretek/Gyakorlat",
-    "Problémamegoldás programozással/Órai"
+    "Matematikai alapismeretek/Gyakorlat"
   ]
 }
